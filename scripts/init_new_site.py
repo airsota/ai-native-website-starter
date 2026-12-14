@@ -11,6 +11,7 @@ from pathlib import Path
 
 TEMPLATE_ROOT = Path(__file__).resolve().parents[1]
 IGNORE_NAMES = {
+    ".git",
     "node_modules",
     ".next",
     "__pycache__",
