@@ -1,0 +1,41 @@
+{
+  "slug": "starter-wealth-roadmap",
+  "entity_type": "l2_scenario",
+  "pillar": "finance",
+  "status": "published",
+  "title_en": "Household Wealth Starter Roadmap: Cash to Compounding",
+  "title_zh": "家庭财富起步路线图：从现金防线到复利增长",
+  "meta_description_en": "A practical step-by-step household wealth roadmap connecting emergency cash reserves, automated DCA investing, and long-term compounding simulation.",
+  "meta_description_zh": "梳理普通家庭从搭建应急备用金防线、优化月度现金流结余到建立自动化指数定投组合的完整实战路线图，并联动复利模拟器测算目标。",
+  "quick_answer_en": "Build a 3-to-6-month emergency fund first, eliminate high-interest debt, and automate monthly index investing so compound interest works uninterrupted over decades.",
+  "quick_answer_zh": "家庭财富增长的正确顺序是：先筑牢 3–6 个月刚性支出应急金，再清偿高息消费债，最后通过发薪日自动定投让复利引擎长周期无中断运转。",
+  "body_md_en": "## Stage-by-Stage Household Financial Architecture\n\nMost financial stress comes from doing things out of order—investing aggressively before securing liquid reserves, or holding too much idle cash out of fear of market volatility. This roadmap sequences the essential building blocks cleanly so every dollar has a clear job.\n\n### Step 1: Establish Your Monthly Burn Rate and Emergency Buffer\n\nCalculate your household's true monthly essential spending and park 3 to 6 months of expenses in a liquid HYSA or money market fund. For example, a household spending \\$4,000 monthly targets \\$12,000 to \\$24,000 in cash reserves before taking equity risk. Having this safety net prevents forced selling during market downturns.\n\n### Step 2: Capture Guaranteed Matches and Clear High-APR Debt\n\nAny employer 401(k) match is an immediate 100% risk-free return, and paying off credit card balances above 15% APR beats nearly every risk-adjusted market return. Low-rate fixed mortgages, by contrast, can coexist alongside disciplined long-term investing.\n\n### Step 3: Automate Long-Term Compounding With DCA\n\nOnce your buffer is funded, route monthly surplus into diversified low-cost index funds using consistent Dollar-Cost Averaging. Keeping investment fees below 0.15% preserves thousands of dollars in compounded returns over multi-decade horizons. Use the interactive Compound Growth Simulator inside the site or conversational workbench to stress-test how saving an extra \\$300 per month shifts your 15-year net worth trajectory and real purchasing power.\n\n### Step 4: Review Quarterly Inside Your Workbench\n\nRevisit your cashflow, asset mix, and financial goals every quarter in the unified workbench so adjustments happen systematically rather than emotionally.",
+  "body_md_zh": "## 家庭财富建设的标准化三步走\n\n许多家庭理财焦虑的根源在于“顺序错位”——要么还没备足应急现金就满仓加杠杆投资，要么因为害怕波动而长期把全部结余放在活期里被通胀侵蚀。按正确顺序搭好底座，才能稳健享受长期复利。\n\n### 第一步：摸清刚性支出并筑牢应急防线\n\n统计家庭每月的必需开销（房贷房租、水电餐饮、保险），将 3 至 6 个月的支出存入高息活期或货币基金。例如每月刚性支出 \\$4,000，则先攒够 \\$12,000 至 \\$24,000 安全垫再加大权益仓位。\n\n### 第二步：拿满确定性红利并消灭高息负债\n\n优先拿满雇主提供的退休金匹配额度（等价于无风险 100% 收益），同时优先偿还利率高于 8%–15% 的消费贷或信用卡欠款。\n\n### 第三步：启动自动化定投与复利滚雪球\n\n现金防线稳固后，把每月结余自动投入低费率宽基指数基金，用定投纪律屏蔽短期情绪干扰。你可以随时点击页面关联的“复利增长模拟器”，或在对话工作台里直接输入家庭月储蓄额，实时测算 10 年与 20 年后的资产规模。",
+  "key_metrics": [
+    {
+      "label_en": "Priority 1",
+      "label_zh": "第一优先级",
+      "value": "3-6m Emergency Cash"
+    },
+    {
+      "label_en": "Priority 2",
+      "label_zh": "第二优先级",
+      "value": "Automate Monthly DCA"
+    }
+  ],
+  "relations": {
+    "requires": ["emergency-fund", "compound-interest"],
+    "compares_with": ["dca-vs-lump-sum"],
+    "linked_tools": ["compound-growth"],
+    "scenarios": []
+  },
+  "source_citations": [
+    {
+      "title": "Bogleheads Getting Started Asset Sequence",
+      "url": "https://www.bogleheads.org/wiki/Prioritizing_investments",
+      "publisher": "Bogleheads Wiki"
+    }
+  ],
+  "last_verified_at": "2026-12-13",
+  "faq": []
+}

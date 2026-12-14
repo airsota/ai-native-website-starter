@@ -1,0 +1,43 @@
+name: Starter Quality & Build CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install backend dependencies
+        run: python3 -m pip install -r backend/requirements.txt
+
+      - name: Compile taxonomy & run 6 SEO gates
+        run: python3 scripts/compile_taxonomy.py --strict
+
+      - name: Compile backend & run E2E security tests
+        run: |
+          python3 -m compileall -q backend/app
+          PYTHONPATH=backend python3 -m unittest discover -s backend/tests -v
+          PYTHONPATH=backend python3 scripts/snapshot_api.py verify
+
+      - name: Typecheck & build Next.js frontend
+        working-directory: web
+        run: |
+          npm install --no-audit --no-fund
+          npx tsc --noEmit
+          npm run build
+
+      - name: Run 7 code health, bundle & typography gates
+        run: python3 scripts/code_health_audit.py

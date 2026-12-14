@@ -1,0 +1,53 @@
+{
+  "slug": "compound-interest",
+  "entity_type": "l0_atom",
+  "pillar": "investing",
+  "status": "published",
+  "title_en": "Compound Interest & Real Return Rate Explained",
+  "title_zh": "复利效应与扣通胀真实收益率全解",
+  "meta_description_en": "Learn how compound interest multiplies long-term wealth, how inflation changes real returns, and how monthly contributions accelerate portfolio growth.",
+  "meta_description_zh": "深入拆解复利效应的计算原理、按月定投复利公式、通货膨胀对实际购买力的影响，以及如何用复利模拟器测算家庭长期资产增长路径。",
+  "quick_answer_en": "Compound interest earns returns on both your original principal and previously accumulated gains, turning time and contribution consistency into the strongest wealth multipliers.",
+  "quick_answer_zh": "复利不仅对初始本金计息，还对历史累积收益继续产生收益；在长期投资中，时间跨度、复利频率与扣除通胀后的真实收益率共同决定最终资产规模。",
+  "body_md_en": "## What Is Compound Interest?\n\nCompound interest occurs when investment returns are reinvested rather than withdrawn, so each new compounding period calculates growth on a larger base. Unlike simple interest, which grows linearly on principal alone, compounding creates an exponential curve whose slope steepens dramatically after the first decade.\n\n### Core Formula and Practical Meaning\n\nWhen you start with initial capital P, contribute PMT each month, and earn an annual nominal return r compounded monthly over t years, your portfolio value grows through two engines working simultaneously: the compounding of existing capital and the compounding of every new monthly deposit. For example, investing \\$10,000 initially plus \\$500 per month at a 7% annual return reaches roughly \\$126,000 in 10 years, but grows past \\$610,000 in 30 years—even though total out-of-pocket contributions are only \\$190,000.\n\n### Why Real Return Matters More Than Nominal Return\n\nHeadline portfolio projections often ignore inflation and fee drag. If an equity index returns 8% nominally while inflation runs at 2.5% and fund expenses cost 0.05%, the real purchasing-power return is approximately 5.45%. Modeling real returns prevents overestimating retirement readiness and forces disciplined comparison between high-fee products and low-cost index funds.\n\n### How to Apply This Atom Today\n\n1. Automate monthly contributions immediately after payday so compounding begins earlier.\n2. Keep expense ratios low because a 1% annual fee compounds against you just as aggressively.\n3. Pair this concept with dollar-cost averaging and an emergency fund so short-term shocks never force you to liquidate compounding assets at market lows.",
+  "body_md_zh": "## 什么是复利效应？\n\n复利效应是指投资所产生的利息或分红不取走，而是自动滚入本金继续参与下一轮增值。与只针对初始本金计息的“单利”不同，复利会让资产曲线呈现指数级上升，且往往在第十年之后才开始释放最惊人的加速度。\n\n### 核心机制与长期差距\n\n假设初始投入 \\$10,000，随后每月坚持定投 \\$500，按年化 7% 按月复利计算：第 10 年末总资产约为 \\$126,000，而坚持到第 30 年末则会突破 \\$610,000——其中你自己累计掏出的本金只有 \\$190,000，其余超过 \\$420,000 全部来自复利滚存。\n\n### 为什么必须扣除通胀看“真实收益率”\n\n在制定家庭财务和退休规划时，直接看名义收益率很容易产生幻觉。如果名义年化收益为 8%，而长期通胀率为 2.5%、基金费率为 0.05%，那么真正代表未来购买力的实际收益率大约只有 5.45%。任何超过 10 年的长期测算，都应当同步观察“名义资产”与“扣除通胀后的今日购买力”。\n\n### 实战落地建议\n\n1. 发薪日自动扣款定投，尽量拉长每一笔资金留在市场里的复利时间。\n2. 严控管理费与交易摩擦成本，每年多出 1% 的费用在 30 年复利下会吞噬超过四分之一的终值。\n3. 务必先配置充足的应急备用金，避免家庭突发支出迫使你在市场低点割肉打断复利进程。",
+  "key_metrics": [
+    {
+      "label_en": "Rule of 72",
+      "label_zh": "72 法则翻倍年限",
+      "value": "72 / Annual Return %"
+    },
+    {
+      "label_en": "10y vs 30y Multiplier (7%)",
+      "label_zh": "7% 年化 10 年 vs 30 年倍数",
+      "value": "1.97x -> 7.61x"
+    },
+    {
+      "label_en": "Real Return Approx",
+      "label_zh": "实际收益率估算",
+      "value": "Nominal % - Inflation %"
+    }
+  ],
+  "relations": {
+    "requires": ["emergency-fund"],
+    "compares_with": ["dca-vs-lump-sum"],
+    "linked_tools": ["compound-growth"],
+    "scenarios": ["starter-wealth-roadmap"]
+  },
+  "source_citations": [
+    {
+      "title": "SEC Investor.gov Compound Interest Basics",
+      "url": "https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest",
+      "publisher": "U.S. SEC"
+    }
+  ],
+  "last_verified_at": "2026-12-13",
+  "faq": [
+    {
+      "q_en": "How does compounding frequency affect final wealth?",
+      "a_en": "Monthly compounding yields slightly more than annual compounding at the same nominal rate, though contribution consistency and time horizon matter far more.",
+      "q_zh": "按月复利和按年复利差距大吗？",
+      "a_zh": "同一年化利率下按月复利略高于按年复利，但长期真正拉开差距的核心仍是投资年限与持续定投金额。"
+    }
+  ]
+}

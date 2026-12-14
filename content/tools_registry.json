@@ -1,0 +1,13 @@
+{
+  "tools": [
+    {
+      "slug": "compound-growth",
+      "module": "investing",
+      "name_en": "Compound Growth & Real Return Simulator",
+      "name_zh": "复利增长与实际购买力模拟器",
+      "summary_en": "Project nominal and inflation-adjusted portfolio growth with monthly contributions.",
+      "summary_zh": "结合初始本金、月度定投与通胀率，测算名义资产与扣除通胀后的实际购买力曲线。",
+      "linked_atom_slugs": ["compound-interest", "emergency-fund", "dca-vs-lump-sum"]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "site_id": "ai-native-starter",
+  "starter_guide_enabled": true,
+  "brand": {
+    "name_en": "AirSOTA Starter",
+    "name_zh": "AirSOTA 智能站点模板",
+    "tagline_en": "AI-Native Bilingual Knowledge Hub & Conversational Workbench",
+    "tagline_zh": "中英双语原子知识库与原生对话工作台"
+  },
+  "domain": "starter.airsota.com",
+  "ports": {
+    "frontend": 3099,
+    "backend": 8099
+  },
+  "i18n": {
+    "locales": ["en", "zh"],
+    "default_locale": "en",
+    "url_strategy": "prefix_non_default"
+  },
+  "compliance": {
+    "ymyl_enabled": true,
+    "disclaimer_en": "Educational and informational purposes only. Not licensed financial, tax, or legal advice.",
+    "disclaimer_zh": "本站内容与工具仅供信息与教育参考，不构成持牌投资、税务或法律建议。"
+  },
+  "adsense": {
+    "enabled": false,
+    "client_env_key": "NEXT_PUBLIC_ADSENSE_CLIENT",
+    "allowed_prefixes": ["/atoms", "/guides", "/scenarios", "/tools"],
+    "blocked_prefixes": ["/", "/workbench", "/admin", "/login", "/account", "/checkout", "/go"]
+  },
+  "analytics": {
+    "ga4_env_key": "NEXT_PUBLIC_GA_MEASUREMENT_ID",
+    "telemetry_enabled": true,
+    "exclude_test_email_domains": ["example.com"]
+  },
+  "workbench": {
+    "guest_demo_enabled": true,
+    "auto_provision_on_signup": true,
+    "modules": [
+      {
+        "key": "finance",
+        "label_en": "Family Finance",
+        "label_zh": "家庭财务",
+        "stage_mode": "overlay",
+        "detail_href": "/atoms/emergency-fund"
+      },
+      {
+        "key": "investing",
+        "label_en": "Compounding & Investing",
+        "label_zh": "复利与投资",
+        "stage_mode": "side",
+        "detail_href": "/atoms/compound-interest"
+      }
+    ]
+  },
+  "memory_domains": [
+    {
+      "key": "cashflow_budget",
+      "label_en": "Cashflow & Budget",
+      "label_zh": "家庭收支与预算",
+      "default_visibility": "shared",
+      "stale_days": 90
+    },
+    {
+      "key": "portfolio_assets",
+      "label_en": "Portfolio & Assets",
+      "label_zh": "资产负债与持仓",
+      "default_visibility": "shared",
+      "stale_days": 60
+    }
+  ]
+}

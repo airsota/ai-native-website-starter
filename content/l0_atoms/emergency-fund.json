@@ -1,0 +1,53 @@
+{
+  "slug": "emergency-fund",
+  "entity_type": "l0_atom",
+  "pillar": "finance",
+  "status": "published",
+  "title_en": "Emergency Fund Sizing: 3 to 12 Months Guide",
+  "title_zh": "家庭应急备用金：3 至 12 个月配置标准",
+  "meta_description_en": "Calculate the right emergency fund size based on monthly essential expenses, household income stability, and liquid cash vehicles like HYSA or money markets.",
+  "meta_description_zh": "系统讲解家庭应急备用金的合理月数测算方法、双职工与自由职业者的差异化标准，以及高息储蓄账户与货币基金等高流动性存放工具选择。",
+  "quick_answer_en": "An emergency fund is a liquid cash buffer covering 3 to 12 months of essential household expenses, protecting long-term investments from forced liquidation during income shocks.",
+  "quick_answer_zh": "家庭应急备用金是覆盖 3 至 12 个月刚性生活支出的高流动性现金缓冲垫，核心作用是在失业、医疗或突发支出时不打断长期投资的复利进程。",
+  "body_md_en": "## Why Every Household Needs an Emergency Fund First\n\nBefore committing capital to volatile assets such as US equities or A-shares, a household needs a shock absorber. An emergency fund ensures that a layoff, medical bill, or urgent home repair is paid in cash rather than high-interest credit card debt or forced stock sales during a bear market.\n\n### Sizing by Income Stability\n\nTarget size depends on essential monthly expenses—housing, groceries, utilities, insurance, and minimum debt payments—not discretionary lifestyle spending:\n- **3 to 6 months**: Dual-income households with stable W-2 employment and low fixed obligations.\n- **6 to 9 months**: Single-income families, households with dependents, or variable bonus/RSU compensation.\n- **9 to 12 months**: Self-employed founders, freelancers, or side-hustle operators with cyclical revenue.\n\nFor example, if a family's essential burn rate is \\$4,500 per month, a 6-month buffer equals \\$27,000 kept in an immediately accessible cash account.\n\n### Where to Hold Liquid Reserves\n\nEmergency cash should prioritize principal safety and T+0/T+1 liquidity over yield chasing. Suitable vehicles include FDIC-insured High-Yield Savings Accounts (HYSA), short-term Treasury bills, or regulated money market funds. Avoid locking emergency reserves into long-duration bonds, volatile cryptocurrencies, or illiquid real estate.\n\n### Replenishment Rules After a Withdrawal\n\nWhen a genuine emergency requires drawing down your reserve, pause discretionary portfolio additions temporarily until the cash buffer is restored to its target month threshold. Separating the emergency account from your daily checking account also reduces accidental spending.\n\n### Integration With Your Financial Memory\n\nRecording your monthly essential expense and current liquid cash inside your household financial memory allows the conversational workbench to compute your exact runway in months and flag when reserves fall below target.",
+  "body_md_zh": "## 为什么家庭理财必须先建应急备用金？\n\n在把资金投入美股、A股等波动性资产之前，家庭必须拥有一道现金防线。应急备用金的价值不在于赚取高收益，而在于遇到裁员、突发医疗或房屋急修时，你不必刷高息信用卡或被迫在股市低谷割肉变现。\n\n### 按收入稳定性测算合理月数\n\n应急金的计算基数必须是“每月刚性支出”（房租房贷、基本餐饮、水电通讯、保险与最低债务还款），而不是包含旅游奢侈品的总消费：\n- **3 到 6 个月**：双职工且岗位稳定的工薪家庭，抗风险能力较强。\n- **6 到 9 个月**：单职工家庭、有抚养子女压力，或收入高度依赖年终奖/RSU 波动的人群。\n- **9 到 12 个月**：自由职业者、独立开发者或现金流波动较大的创业/副业经营者。\n\n举个例子，如果一个家庭每月刚性支出为 \\$4,500（或人民币 15,000 元），那么 6 个月的安全垫目标就是 \\$27,000（或 90,000 元）。\n\n### 应急金应该放在哪里？\n\n存放工具的核心要求是“本金安全 + 随时可取（T+0/T+1）”，切忌为了多赚 2% 收益而承担本金回撤风险。推荐存放于高息活期储蓄账户（HYSA）、货币市场基金或短期国债逆回购。\n\n### 与工作台财务记忆联动\n\n在对话工作台录入每月刚性支出与当前现金余额后，系统会自动算出你的现金续航月数，并在低于目标月数时优先提醒补足防线，再安排后续定投。",
+  "key_metrics": [
+    {
+      "label_en": "Dual-Income Target",
+      "label_zh": "双职工推荐月数",
+      "value": "3 - 6 Months"
+    },
+    {
+      "label_en": "Single-Income / Freelance",
+      "label_zh": "单职工/自由职业推荐",
+      "value": "6 - 12 Months"
+    },
+    {
+      "label_en": "Required Liquidity",
+      "label_zh": "流动性要求",
+      "value": "T+0 / T+1 Cash"
+    }
+  ],
+  "relations": {
+    "requires": [],
+    "compares_with": ["compound-interest"],
+    "linked_tools": ["compound-growth"],
+    "scenarios": ["starter-wealth-roadmap"]
+  },
+  "source_citations": [
+    {
+      "title": "CFPB Guide to Building an Emergency Fund",
+      "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+      "publisher": "CFPB"
+    }
+  ],
+  "last_verified_at": "2026-12-13",
+  "faq": [
+    {
+      "q_en": "Should I invest my emergency fund in index ETFs?",
+      "a_en": "No. Equity ETFs can drop 20% to 40% precisely during recessions when layoff risk rises, defeating the purpose of an emergency buffer.",
+      "q_zh": "应急备用金可以买宽基指数 ETF 吗？",
+      "a_zh": "不建议。权益类指数在经济下行和失业风险上升期往往同步下跌 20%–40%，会严重削弱现金缓冲垫的保护作用。"
+    }
+  ]
+}

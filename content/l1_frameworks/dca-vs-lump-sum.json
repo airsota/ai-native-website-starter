@@ -1,0 +1,41 @@
+{
+  "slug": "dca-vs-lump-sum",
+  "entity_type": "l1_framework",
+  "pillar": "investing",
+  "status": "published",
+  "title_en": "Dollar-Cost Averaging vs Lump Sum Investing",
+  "title_zh": "定投（DCA）与一次性投入（Lump Sum）策略对比",
+  "meta_description_en": "Compare Dollar-Cost Averaging and Lump Sum investing across expected returns, drawdown protection, behavioral discipline, and cashflow reality.",
+  "meta_description_zh": "深度对比定期定额投资（DCA）与大额一次性买入在历史胜率、最大回撤控制、行为心理学及工薪家庭现金流适配度上的核心差异。",
+  "quick_answer_en": "Lump sum investing outperforms roughly two-thirds of the time because cash enters compounding earlier, while DCA reduces regret risk and matches monthly salary cashflow.",
+  "quick_answer_zh": "从历史数学期望看，一次性投入约有三分之二的时间跑赢分批定投（因为资金更早进入复利）；但定投能显著降低买在阶段高点的心理踏空与回撤焦虑，更契合工薪阶层的月度现金流。",
+  "body_md_en": "## Comparing Two Classic Capital Deployment Frameworks\n\nInvestors who receive a bonus, RSU vest, or property sale proceeds often face a practical dilemma: deploy the entire lump sum into index ETFs immediately, or spread purchases evenly over 6 to 12 months using Dollar-Cost Averaging (DCA).\n\n### Historical Math Favoring Lump Sum\n\nBecause broad equity markets tend to trend upward over multi-year horizons, holding cash on the sidelines carries an opportunity cost. Empirical studies across US and global markets show that immediate lump-sum deployment beats staggered DCA roughly 68% of the time over 12-month windows, simply because capital spends more time capturing compound interest and dividends.\n\n### Behavioral Edge of Dollar-Cost Averaging\n\nHowever, optimal spreadsheets fail if panic causes you to abandon the plan after a 15% market drop. DCA shines in two real-world contexts:\n1. **Cashflow investing**: Most households invest out of monthly paychecks, making DCA automatic rather than a choice.\n2. **Regret minimization**: Splitting a \\$60,000 windfall into six monthly tranches of \\$10,000 caps short-term timing regret while keeping unused cash in a high-yield money market fund.\n\n### Volatility and Valuation Considerations\n\nNotice that DCA does not eliminate equity risk—once all tranches are invested, your portfolio carries the exact same market exposure as a lump sum. Its real function is smoothing entry anxiety during periods of elevated volatility or uncertain household cash needs.\n\n### Practical Hybrid Rule\n\nFor regular salary savings, invest immediately every payday. For an unusually large windfall exceeding 20% of your net worth, deploy 50% immediately to capture market exposure and schedule the remaining 50% over 3 to 6 fixed monthly dates without discretionary market timing.",
+  "body_md_zh": "## 两种经典资金入场策略的本质差异\n\n当你拿到一笔年终奖、RSU 解禁资金或卖房回款时，往往会面临一个经典难题：是一次性全部买入指数基金（Lump Sum），还是分 6 到 12 个月分批定投（DCA）？\n\n### 为什么一次性投入数学胜率更高\n\n在长期向上的权益市场中，现金滞留在场外本身就意味着机会成本。针对美股及全球主要市场几十年的历史回测表明：以 12 个月为窗口，一次性全额投入约有 68% 的概率跑赢分批定投，核心原因在于所有资金更早参与了复利与股息再投资。\n\n### 为什么定投在真实人性中不可替代\n\n表格上的最优解一旦遇到入场次月市场回撤 15% 就可能让人心态崩溃、割肉离场。定投在两个场景下极具实战价值：\n1. **工薪现金流匹配**：绝大多数家庭本来就是按月领薪、按月结余，发薪日定投是最自然的纪律化执行。\n2. **降低大额入场悔恨值**：如果手头突然多出 \\$60,000 的大额闲钱，拆分为每月 \\$10,000 分 6 个月买入（未买入部分放货币基金吃息），能极大缓解恐高心理。\n\n### 推荐的混合执行规则\n\n日常工资结余直接发薪即投；若遇到超过家庭净资产 20% 的单笔大额资金，可采用“先投 50% 锁定仓位，剩余 50% 按固定日期分 3–6 个月机械买完”的混合方案。",
+  "key_metrics": [
+    {
+      "label_en": "Lump Sum Historical Win Rate",
+      "label_zh": "一次性投入历史胜率",
+      "value": "~68% (12m Window)"
+    },
+    {
+      "label_en": "Hybrid Windfall Split",
+      "label_zh": "大额资金折中建议",
+      "value": "50% Now + 50% Over 3-6m"
+    }
+  ],
+  "relations": {
+    "requires": ["compound-interest", "emergency-fund"],
+    "compares_with": ["compound-interest"],
+    "linked_tools": ["compound-growth"],
+    "scenarios": ["starter-wealth-roadmap"]
+  },
+  "source_citations": [
+    {
+      "title": "Vanguard Research: Cost Averaging vs Lump Sum",
+      "url": "https://investor.vanguard.com/investor-resources-education/news/lump-sum-investing-versus-cost-averaging-which-is-better",
+      "publisher": "Vanguard"
+    }
+  ],
+  "last_verified_at": "2026-12-13",
+  "faq": []
+}

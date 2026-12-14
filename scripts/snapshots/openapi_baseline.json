@@ -1,0 +1,138 @@
+{
+  "title": "AirSOTA Starter API",
+  "routes": {
+    "/api/admin/ai/assistant-funnel": [
+      "get"
+    ],
+    "/api/admin/ai/memory-coverage": [
+      "get"
+    ],
+    "/api/admin/ai/workbench-tools": [
+      "get"
+    ],
+    "/api/admin/entities": [
+      "get"
+    ],
+    "/api/admin/entities/draft": [
+      "post"
+    ],
+    "/api/admin/entities/{slug}": [
+      "put"
+    ],
+    "/api/admin/entities/{slug}/publish": [
+      "post"
+    ],
+    "/api/admin/entities/{slug}/rollback": [
+      "post"
+    ],
+    "/api/admin/entities/{slug}/validate": [
+      "post"
+    ],
+    "/api/admin/external-snapshot": [
+      "get"
+    ],
+    "/api/admin/graph/health": [
+      "get"
+    ],
+    "/api/admin/overview": [
+      "get"
+    ],
+    "/api/admin/seo/adsense-status": [
+      "get"
+    ],
+    "/api/admin/seo/health": [
+      "get"
+    ],
+    "/api/admin/seo/indexnow/logs": [
+      "get"
+    ],
+    "/api/admin/seo/indexnow/push": [
+      "post"
+    ],
+    "/api/admin/seo/overrides": [
+      "get",
+      "put"
+    ],
+    "/api/admin/system-health": [
+      "get"
+    ],
+    "/api/admin/system/audit-logs": [
+      "get"
+    ],
+    "/api/admin/system/flags": [
+      "get"
+    ],
+    "/api/admin/system/flags/{flag_key}": [
+      "put"
+    ],
+    "/api/admin/users": [
+      "get"
+    ],
+    "/api/admin/users/{user_id}/ban": [
+      "patch"
+    ],
+    "/api/admin/users/{user_id}/journey": [
+      "get"
+    ],
+    "/api/admin/users/{user_id}/role": [
+      "patch"
+    ],
+    "/api/auth/dev-admin-login": [
+      "post"
+    ],
+    "/api/auth/google/callback": [
+      "get"
+    ],
+    "/api/auth/google/url": [
+      "get"
+    ],
+    "/api/auth/logout": [
+      "post"
+    ],
+    "/api/auth/me": [
+      "get"
+    ],
+    "/api/memory/facts": [
+      "get"
+    ],
+    "/api/memory/facts/batch": [
+      "post"
+    ],
+    "/api/memory/facts/{fact_id}": [
+      "patch"
+    ],
+    "/api/memory/overview": [
+      "get"
+    ],
+    "/api/public/assistant/turn": [
+      "post"
+    ],
+    "/api/public/content/atoms": [
+      "get"
+    ],
+    "/api/public/content/entity/{slug}": [
+      "get"
+    ],
+    "/api/public/content/search": [
+      "get"
+    ],
+    "/api/public/telemetry/event": [
+      "post"
+    ],
+    "/api/public/tools": [
+      "get"
+    ],
+    "/api/public/tools/{slug}/execute": [
+      "post"
+    ],
+    "/api/workbench/chat/bootstrap": [
+      "get"
+    ],
+    "/api/workbench/chat/turn": [
+      "post"
+    ],
+    "/healthz": [
+      "get"
+    ]
+  }
+}

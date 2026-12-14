@@ -1,0 +1,28 @@
+module.exports = {
+  apps: [
+    {
+      name: "{{SITE_ID}}-api",
+      cwd: "{{SITE_DIR}}/backend",
+      script: "venv/bin/uvicorn",
+      args: "app.main:app --host 127.0.0.1 --port {{BACKEND_PORT}}",
+      env: {
+        APP_ENV: "production",
+        SITE_CONFIG_PATH: "{{SITE_DIR}}/site.config.json"
+      },
+      autorestart: true,
+      max_memory_restart: "512M"
+    },
+    {
+      name: "{{SITE_ID}}-web",
+      cwd: "{{SITE_DIR}}/web",
+      script: "npm",
+      args: "run start -- -H 127.0.0.1 -p {{FRONTEND_PORT}}",
+      env: {
+        NODE_ENV: "production",
+        PORT: "{{FRONTEND_PORT}}"
+      },
+      autorestart: true,
+      max_memory_restart: "768M"
+    }
+  ]
+};

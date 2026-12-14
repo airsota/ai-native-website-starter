@@ -1,0 +1,18 @@
+# AirSOTA AI-Native Website Starter
+
+> Bilingual (EN/ZH) starter architecture built around the Content x Headless Tool x Domain Memory triad, unified Conversational Workbench, 6-Tab Admin Portal, and 13 automated SEO/Code Health gates.
+
+## Core Architecture
+- `site.config.json`: Single source of truth for brand, domain, ports, locales, YMYL compliance, AdSense route gates, workbench modules, and structured memory domains.
+- `content/`: Bilingual L0 atoms (`l0_atoms/`), L1 strategy comparisons (`l1_frameworks/`), and L2 scenario roadmaps (`l2_scenarios/`).
+- `backend/app/tools/<slug>/`: Headless deterministic engines (`schema.py`, `engine.py`, `spec.py`) shared by standalone `/tools/<slug>` SEO pages and `/workbench` LLM tool calls.
+- `backend/app/services/memory_service.py`: Structured Domain Memory with provenance (`source_type`, `source_ref`), `private`/`shared` visibility, and empty/stale domain onboarding signals.
+- `backend/app/routers/admin/` + `web/src/features/admin/`: Modular 6-Tab Admin Portal (Overview & External Snapshots, Users & 360° Journey, Content Engine, AI & Memory Diagnostics, SEO & IndexNow/AdSense, Feature Flags & Audit Logs).
+
+## Agent Instructions
+- Read `AGENTS.md` before editing any code or content.
+- Validate content & SEO gates: `python3 scripts/compile_taxonomy.py --strict`
+- Validate code health & 13px typography floor: `python3 scripts/code_health_audit.py`
+- Run backend E2E & security tests: `PYTHONPATH=backend python3 -m unittest discover -s backend/tests -v`
+- Verify API contract parity: `PYTHONPATH=backend python3 scripts/snapshot_api.py verify`
+- Build frontend: `cd web && npx tsc --noEmit && npm run build`
