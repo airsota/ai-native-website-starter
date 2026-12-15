@@ -1,7 +1,8 @@
-import fs from "node:fs";
-import path from "node:path";
 import { NextResponse } from "next/server";
+import { getPublishedEntities, getRegisteredTools } from "@/lib/seoDiscovery";
 import { SITE_CONFIG } from "@/lib/siteConfig";
+
+export const dynamic = "force-dynamic";
 
 export function GET() {
   const base = `https://${SITE_CONFIG.domain}`;
@@ -12,8 +13,12 @@ export function GET() {
     ``,
     `## Key Surfaces`,
     `- Home & Public Assistant Router: ${base}/`,
-    `- Builder Playbook & AI Prompts: ${base}/guide`,
-    `- Interactive Headless Tool: ${base}/tools/compound-growth`,
+    ...(SITE_CONFIG.starter_guide_enabled
+      ? [`- Builder Playbook & AI Prompts: ${base}/guide`]
+      : []),
+    ...getRegisteredTools().map(
+      (tool) => `- ${tool.name_en}: ${base}/tools/${tool.slug} — ${tool.summary_en}`,
+    ),
     `- Conversational Workbench: ${base}/workbench`,
     `- Privacy Policy: ${base}/privacy`,
     `- Terms of Service: ${base}/terms`,
@@ -22,23 +27,8 @@ export function GET() {
     `## Published Knowledge Entities`,
   ];
 
-  try {
-    const p = path.resolve(process.cwd(), "..", "memory", "cache", "retrieval_chunks.json");
-    if (fs.existsSync(p)) {
-      const items = JSON.parse(fs.readFileSync(p, "utf-8")) as Array<{
-        title_en: string;
-        quick_answer_en: string;
-        url: string;
-        status: string;
-      }>;
-      for (const item of items) {
-        if (item.status === "published") {
-          lines.push(`- [${item.title_en}](${base}${item.url}): ${item.quick_answer_en}`);
-        }
-      }
-    }
-  } catch {
-    // ignore missing cache
+  for (const item of getPublishedEntities()) {
+    lines.push(`- [${item.title_en}](${base}${item.url}): ${item.quick_answer_en}`);
   }
 
   return new NextResponse(lines.join("\n"), {

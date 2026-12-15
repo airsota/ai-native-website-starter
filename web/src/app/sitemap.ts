@@ -1,27 +1,35 @@
 import type { MetadataRoute } from "next";
-import fs from "node:fs";
-import path from "node:path";
+import { getPublishedEntities, getRegisteredTools } from "@/lib/seoDiscovery";
 import { SITE_CONFIG } from "@/lib/siteConfig";
+
+export const dynamic = "force-dynamic";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = `https://${SITE_CONFIG.domain}`;
   const urls: MetadataRoute.Sitemap = [
     { url: base, changeFrequency: "weekly", priority: 1.0 },
-    { url: `${base}/tools/compound-growth`, changeFrequency: "monthly", priority: 0.9 },
   ];
+  const seen = new Set<string>([base]);
 
-  try {
-    const p = path.resolve(process.cwd(), "..", "memory", "cache", "retrieval_chunks.json");
-    if (fs.existsSync(p)) {
-      const items = JSON.parse(fs.readFileSync(p, "utf-8")) as Array<{ url: string; status: string }>;
-      for (const item of items) {
-        if (item.status === "published") {
-          urls.push({ url: `${base}${item.url}`, changeFrequency: "monthly", priority: 0.8 });
-        }
-      }
-    }
-  } catch {
-    // fallback to base routes
+  const addUrl = (url: string, changeFrequency: "weekly" | "monthly", priority: number) => {
+    if (seen.has(url)) return;
+    seen.add(url);
+    urls.push({ url, changeFrequency, priority });
+  };
+
+  if (SITE_CONFIG.starter_guide_enabled) {
+    addUrl(`${base}/guide`, "monthly", 0.7);
   }
+
+  for (const tool of getRegisteredTools()) {
+    addUrl(`${base}/tools/${tool.slug}`, "monthly", 0.9);
+  }
+
+  for (const entity of getPublishedEntities()) {
+    addUrl(`${base}${entity.url}`, "monthly", 0.8);
+  }
+
+  addUrl(`${base}/privacy`, "monthly", 0.3);
+  addUrl(`${base}/terms`, "monthly", 0.3);
   return urls;
 }
